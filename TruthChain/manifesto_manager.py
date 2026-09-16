@@ -37,9 +37,15 @@ class ManifestoManager:
         "LDF_2016.pdf",
         "LDF_2021.pdf",
         "LDF_2026.pdf",
+        "LDF_2011.pdf",
         "UDF_2016.pdf",
         "UDF_2021.pdf",
         "UDF_2026.pdf",
+        "UDF_2011.pdf",
+        "BJP_2016.pdf",
+        "BJP_2021.pdf",
+        "BJP_2026.pdf",
+        "BJP_2011.pdf",
     }
 
     def __init__(self, base_dir=None):
@@ -202,8 +208,8 @@ class ManifestoManager:
 
     def _find_manifesto_path(self, filename):
         """Locate a manifesto file in the known party/year folders."""
-        for party in ["LDF", "UDF"]:
-            for year in ["2016", "2021", "2026"]:
+        for party in ["LDF", "UDF","BJP"]:
+            for year in ["2016", "2021", "2026","2011"]:
                 candidate = self.data_dir / party / year / filename
                 if candidate.exists():
                     return candidate

@@ -3,8 +3,107 @@
     "party": "LDF",
     "year": 2021,
     "filename": "LDF_2021.pdf",
-    "upload_time": "2026-08-06 18:11",
-    "file_size": "0.0 MB",
+    "upload_time": "2026-08-07 08:18",
+    "file_size": "17.68 MB",
+    "status": "Collected",
+    "translated": true,
+    "translation_path": "C:\\Users\\hp\\OneDrive\\Desktop\\main project\\electionmanifesto\\TruthChain\\data\\LDF\\2021\\LDF_2021_EN.txt",
+    "extraction_method": "ocr"
+  },
+  "UDF_2026.pdf": {
+    "party": "UDF",
+    "year": 2026,
+    "filename": "UDF_2026.pdf",
+    "upload_time": "2026-08-07 08:08",
+    "file_size": "12.08 MB",
+    "status": "Collected",
+    "translated": true,
+    "translation_path": "C:\\Users\\hp\\OneDrive\\Desktop\\main project\\electionmanifesto\\TruthChain\\data\\UDF\\2026\\UDF_2026_EN.txt",
+    "extraction_method": "ocr"
+  },
+  "LDF_2016.pdf": {
+    "party": "LDF",
+    "year": 2016,
+    "filename": "LDF_2016.pdf",
+    "upload_time": "2026-08-19 20:32",
+    "file_size": "0.45 MB",
+    "status": "Collected",
+    "translated": true,
+    "translation_path": "C:\\Users\\hp\\OneDrive\\Desktop\\main project\\electionmanifesto\\TruthChain\\data\\LDF\\2016\\LDF_2016_EN.txt",
+    "extraction_method": "ocr"
+  },
+  "BJP_2021.pdf": {
+    "party": "BJP",
+    "year": 2021,
+    "filename": "BJP_2021.pdf",
+    "upload_time": "2026-08-22 14:53",
+    "file_size": "4.5 MB",
+    "status": "Collected",
+    "translated": true,
+    "translation_path": "C:\\Users\\hp\\OneDrive\\Desktop\\main project\\electionmanifesto\\TruthChain\\data\\BJP\\2021\\BJP_2021_EN.txt",
+    "extraction_method": "ocr"
+  },
+  "UDF_2011.pdf": {
+    "party": "UDF",
+    "year": 2011,
+    "filename": "UDF_2011.pdf",
+    "upload_time": "2026-08-22 14:54",
+    "file_size": "0.19 MB",
+    "status": "Collected",
+    "translated": true,
+    "translation_path": "C:\\Users\\hp\\OneDrive\\Desktop\\main project\\electionmanifesto\\TruthChain\\data\\UDF\\2011\\UDF_2011_EN.txt",
+    "extraction_method": "direct"
+  },
+  "LDF_2011.pdf": {
+    "party": "LDF",
+    "year": 2011,
+    "filename": "LDF_2011.pdf",
+    "upload_time": "2026-08-22 14:54",
+    "file_size": "1.05 MB",
+    "status": "Collected",
+    "translated": true,
+    "translation_path": "C:\\Users\\hp\\OneDrive\\Desktop\\main project\\electionmanifesto\\TruthChain\\data\\LDF\\2011\\LDF_2011_EN.txt",
+    "extraction_method": "direct"
+  },
+  "UDF_2016.pdf": {
+    "party": "UDF",
+    "year": 2016,
+    "filename": "UDF_2016.pdf",
+    "upload_time": "2026-08-22 14:54",
+    "file_size": "0.18 MB",
+    "status": "Collected",
+    "translated": true,
+    "translation_path": "C:\\Users\\hp\\OneDrive\\Desktop\\main project\\electionmanifesto\\TruthChain\\data\\UDF\\2016\\UDF_2016_EN.txt",
+    "extraction_method": "direct"
+  },
+  "UDF_2021.pdf": {
+    "party": "UDF",
+    "year": 2021,
+    "filename": "UDF_2021.pdf",
+    "upload_time": "2026-08-22 14:55",
+    "file_size": "0.21 MB",
+    "status": "Collected",
+    "translated": true,
+    "translation_path": "C:\\Users\\hp\\OneDrive\\Desktop\\main project\\electionmanifesto\\TruthChain\\data\\UDF\\2021\\UDF_2021_EN.txt",
+    "extraction_method": "direct"
+  },
+  "BJP_2026.pdf": {
+    "party": "BJP",
+    "year": 2026,
+    "filename": "BJP_2026.pdf",
+    "upload_time": "2026-08-22 14:56",
+    "file_size": "19.43 MB",
     "status": "Collected"
+  },
+  "LDF_2026.pdf": {
+    "party": "LDF",
+    "year": 2026,
+    "filename": "LDF_2026.pdf",
+    "upload_time": "2026-08-22 14:56",
+    "file_size": "5.33 MB",
+    "status": "Collected",
+    "translated": true,
+    "translation_path": "C:\\Users\\hp\\OneDrive\\Desktop\\main project\\electionmanifesto\\TruthChain\\data\\LDF\\2026\\LDF_2026_EN.txt",
+    "extraction_method": "direct"
   }
 }
