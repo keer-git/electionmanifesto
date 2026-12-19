@@ -1,0 +1,2 @@
+/* Replaces the default Vite template styles, which centre the whole page. */
+html, body, #root { margin: 0; padding: 0; width: 100%; min-height: 100%; display: block; text-align: left; }
